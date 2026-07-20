@@ -1,0 +1,14 @@
+{
+  "go.goroot": "/home/miyazak8/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.25.0.linux-amd64",
+  "go.alternateTools": {
+    "go": "/home/miyazak8/go/pkg/mod/golang.org/toolchain@v0.0.1-go1.25.0.linux-amd64/bin/go",
+    "gopls": "/home/miyazak8/go/bin/gopls"
+  },
+  "go.toolsEnvVars": {
+    "GOTOOLCHAIN": "go1.25.0+auto",
+    "GOPATH": "/home/miyazak8/go"
+  },
+  "gopls": {
+    "linksInHover": false
+  }
+}
